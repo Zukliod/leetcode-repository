@@ -114,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0180-consecutive-numbers](https://github.com/Zukliod/leetcode-repository/tree/master/0180-consecutive-numbers) |
+| [1280-students-and-examinations](https://github.com/Zukliod/leetcode-repository/tree/master/1280-students-and-examinations) |
 ## Stack
 |  |
 | ------- |
